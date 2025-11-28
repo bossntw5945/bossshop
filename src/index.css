@@ -1,0 +1,86 @@
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212 !important; 
+    color: #e0e0e0 !important;
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+.container {
+    max-width: 1300px;
+}
+
+.header-speed {
+    background-image: linear-gradient(135deg, #FF5733 0%, #C70039 100%);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255, 87, 51, 0.4);
+    animation: fadeIn 1s ease-out;
+}
+.header-speed h1 {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-weight: 900;
+}
+
+section {
+    animation: fadeIn 0.8s ease-out 0.2s backwards;
+}
+
+.card {
+    border: 1px solid #333;
+    border-radius: 8px;
+    background-color: #1e1e1e; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(255, 87, 51, 0.4);
+}
+
+.card-title {
+    color: #FFC300;
+}
+
+.badge {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.btn-primary, .btn-outline-primary, .btn-danger, .btn-outline-danger {
+    --bs-btn-bg: #FF5733; 
+    --bs-btn-border-color: #FF5733;
+    --bs-btn-hover-bg: #C70039;
+    --bs-btn-hover-border-color: #C70039;
+    --bs-btn-active-bg: #900C3F;
+    --bs-btn-active-border-color: #900C3F;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-primary, .btn-outline-danger {
+    --bs-btn-color: #FF5733;
+    --bs-btn-hover-color: white;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.text-center-force {
+    text-align: center !important;
+}
+
+.alert-info {
+    background-color: #2a2a44;
+    color: #8c8cd9;
+    border-color: #555588;
+}
